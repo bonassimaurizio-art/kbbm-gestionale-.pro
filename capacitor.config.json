@@ -1,0 +1,13 @@
+{
+  "appId": "com.kbbm.gestionale",
+  "appName": "KBBM LLC-FZ",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 0
+    }
+  }
+}
